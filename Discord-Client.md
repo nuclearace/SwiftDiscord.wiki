@@ -27,7 +27,7 @@ Events
 Most Discord events are intercepted by the client and used to update its internal state. An event is then fired for that event for which you can add listeners for. For example, to listen for channels messages you would attach a listener like so:
 
 ```swift
-client.on("message") {data in
+client.on("messageCreate") {data in
 	let message = data[0] as! DiscordMessage
 	// do something with your message
 }
