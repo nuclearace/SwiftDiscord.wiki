@@ -1,4 +1,4 @@
-The main class that you will most likely only ever be interacting with directly. The DiscordClient is in charge of keeping track of a Bot's/User's state. This includes connected guilds and its associated channels, members roles, etc. 
+The main class that you will interacting with. The DiscordClient is in charge of keeping track of a Bot's/User's state. This includes connected guilds and its associated channels, members roles, etc. 
 
 ```swift
 open class DiscordClient : DiscordClientSpec, DiscordDispatchEventHandler {
