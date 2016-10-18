@@ -40,4 +40,8 @@ In the event that the event is handled, then the event name emitted will be the 
 Event names can be found [here](https://github.com/nuclearace/SwiftDiscord/blob/master/Sources/SwiftDiscord/DiscordDispatchEvent.swift). You can find the currently handled events [here](https://github.com/nuclearace/SwiftDiscord/blob/master/Sources/SwiftDiscord/DiscordDispatchEventHandler.swift#L23). 
 Because this library is being rapidly updated, the list of handled events may change. 
 
+REST API
+========
+The Discord REST API can be easily accessed through the DiscordClient. Most endpoints that are used to retrieve things, i.e. GET, take a callback as their final argument. While most other endpoints do not take a callback, their changes will be received through event listeners.
+
 More documentation to come soon...
