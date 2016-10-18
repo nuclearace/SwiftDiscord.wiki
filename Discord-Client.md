@@ -22,6 +22,24 @@ open class DiscordClient : DiscordClientSpec, DiscordDispatchEventHandler {
 }
 ```
 
+Creating a Client
+=================
+A client requires a JWT to authenticate with Discord. This can be found on your bot/application's page.
+
+Once you have your JWT, you can create a client instance.
+
+```swift
+let client = DiscordClient(token: "my token")
+```
+
+Connecting Your Client
+-----------------------
+Once you've created your client and added all the event listeners, you can connect. A `connect` event will be fired once the client is connected
+
+```swift
+client.connect()
+```
+
 Events
 ======
 Most Discord events are intercepted by the client and used to update its internal state. An event is then fired for that event for which you can add listeners for. For example, to listen for channels messages you would attach a listener like so:
